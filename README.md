@@ -23,6 +23,9 @@ Public users should access only the web tier. The application tier must accept r
 - **Internet Gateway:** Provides internet connectivity to the public tier.
 - **Security Groups:** Control traffic between the three tiers.
 
+## Diagram 
+![](diag.png)
+
 ### Screenshot 1 :VPC Structure 
 ![](ss-1.png)
 
